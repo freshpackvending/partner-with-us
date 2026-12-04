@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Fresh Pack Vending | Trading Card Vending Machines</title>
+<meta name="description" content="Discover Fresh Pack Vending. We’re bringing Pokémon cards and trading card collectibles closer to you through modern vending machines and convenient locations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F4EEDD;--ink:#202329;--muted:#565D67;--line:#D9D3C0;--green:#3CDC76;--gold:#D6B66C;--card:#FBF8F0;
+--display:"Bricolage Grotesque","Arial Black",system-ui,sans-serif;--body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+header img{display:block;height:40px;width:auto}
+a.back{font-weight:700;text-decoration:none;border-bottom:2px solid var(--gold)}
+h1,h2,h3{font-family:var(--display);font-weight:800;margin:0}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.02;letter-spacing:-.02em;margin-bottom:20px}
+h2{font-size:clamp(28px,5vw,42px);line-height:1.08;letter-spacing:-.01em;margin-bottom:18px}
+h3{font-size:20px;line-height:1.15;margin-bottom:6px}
+p{margin:0 0 14px}
+.strong{font-weight:700;font-size:19px}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink);font-size:16px;transition:background .2s,color .2s}
+.btn:hover{background:var(--green);color:var(--ink);border-color:var(--green)}
+.btn.alt{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.btn.alt:hover{background:var(--green);border-color:var(--green)}
+.btn.line{background:transparent;color:#fff;border-color:#fff}
+.btn.line:hover{background:var(--green);color:var(--ink);border-color:var(--green)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.band{padding:72px 0}
+.hero{padding:56px 0 72px}
+.hero .wrap{display:grid;gap:36px;align-items:center}
+.hero p{max-width:54ch}
+.art{background:var(--gold);border-radius:20px;display:flex;justify-content:center;align-items:flex-end;padding:28px 20px 0;min-height:340px}
+.art svg{height:320px;width:auto;display:block}
+.story .wrap{display:grid;gap:12px}
+.story p{max-width:62ch}
+.mission{background:var(--green);text-align:center}
+.mission h2{font-size:clamp(34px,7vw,56px);max-width:14em;margin-left:auto;margin-right:auto}
+.mission p{max-width:46em;margin-left:auto;margin-right:auto;font-size:clamp(17px,2.3vw,20px)}
+.lead{max-width:60ch;color:var(--muted)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:28px}
+.feat{background:var(--card);border:1.5px solid var(--ink);border-radius:14px;padding:22px}
+.feat p{margin:0;color:var(--muted)}
+.ico{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--green);margin-bottom:14px}
+.more{background:var(--gold)}
+.more .wrap{max-width:760px}
+.partner .box{background:var(--card);border:1.5px solid var(--ink);border-radius:18px;padding:clamp(24px,5vw,48px);max-width:820px;margin:0 auto}
+.partner p{max-width:60ch}
+.closing{background:var(--ink);color:#fff;text-align:center}
+.closing h2{max-width:16em;margin-left:auto;margin-right:auto}
+.closing p{color:#D6D2C6;max-width:50ch;margin-left:auto;margin-right:auto}
+.closing .strong{color:#fff}
+.closing .row{justify-content:center}
+footer{padding:22px 0;font-size:14px;color:var(--muted)}
+footer a{margin-right:18px;color:var(--muted)}
+@media(min-width:860px){
+  .hero .wrap{grid-template-columns:1.15fr .85fr;gap:56px}
+  .story .wrap{grid-template-columns:1fr 1.2fr;gap:56px;align-items:start}
+}
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a href="index.html" aria-label="Fresh Pack Vending home"><img src="images/logo.png" alt="Fresh Pack Vending" width="160" height="40"></a>
+  <a class="back" href="index.html">Back to site</a>
+</div></header>
+<main>
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Bringing the Excitement of Collecting to You.</h1>
+        <p>The thrill of opening a fresh pack. The excitement of discovering your next favorite card. The memories that come with collecting.</p>
+        <p>Fresh Pack Vending brings trading cards and collectibles closer to you through modern vending machines designed to make collecting more convenient, accessible, and exciting.</p>
+        <p class="strong">Your next favorite pull could be just around the corner.</p>
+        <div class="row">
+          <a class="btn alt" href="index.html#request">Become a location partner</a>
+          <a class="btn" href="mailto:freshpackvending@gmail.com">Get in touch</a>
+        </div>
+      </div>
+      <div class="art"><svg viewBox="0 0 120 196" role="img" aria-label="Illustration of a Fresh Pack vending machine" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="6" width="108" height="190" rx="8" fill="#202329"/><rect x="12" y="12" width="96" height="162" rx="5" fill="#2F343C"/><rect x="18" y="22" width="84" height="20" rx="3" fill="#fff"/><rect x="24" y="26" width="12" height="12" fill="#3CDC76"/><rect x="42" y="26" width="12" height="12" fill="#D6B66C"/><rect x="60" y="26" width="12" height="12" fill="#202329"/><rect x="78" y="26" width="12" height="12" fill="#3CDC76"/><rect x="18" y="48" width="84" height="20" rx="3" fill="#fff"/><rect x="24" y="52" width="12" height="12" fill="#3CDC76"/><rect x="42" y="52" width="12" height="12" fill="#D6B66C"/><rect x="60" y="52" width="12" height="12" fill="#202329"/><rect x="78" y="52" width="12" height="12" fill="#3CDC76"/><rect x="18" y="74" width="84" height="20" rx="3" fill="#fff"/><rect x="24" y="78" width="12" height="12" fill="#3CDC76"/><rect x="42" y="78" width="12" height="12" fill="#D6B66C"/><rect x="60" y="78" width="12" height="12" fill="#202329"/><rect x="78" y="78" width="12" height="12" fill="#3CDC76"/><rect x="18" y="100" width="84" height="20" rx="3" fill="#fff"/><rect x="24" y="104" width="12" height="12" fill="#3CDC76"/><rect x="42" y="104" width="12" height="12" fill="#D6B66C"/><rect x="60" y="104" width="12" height="12" fill="#202329"/><rect x="78" y="104" width="12" height="12" fill="#3CDC76"/><rect x="18" y="126" width="84" height="20" rx="3" fill="#fff"/><rect x="24" y="130" width="12" height="12" fill="#3CDC76"/><rect x="42" y="130" width="12" height="12" fill="#D6B66C"/><rect x="60" y="130" width="12" height="12" fill="#202329"/><rect x="78" y="130" width="12" height="12" fill="#3CDC76"/><rect x="18" y="152" width="84" height="20" rx="3" fill="#fff"/><rect x="24" y="156" width="12" height="12" fill="#3CDC76"/><rect x="42" y="156" width="12" height="12" fill="#D6B66C"/><rect x="60" y="156" width="12" height="12" fill="#202329"/><rect x="78" y="156" width="12" height="12" fill="#3CDC76"/><rect x="38" y="178" width="44" height="10" rx="3" fill="#D6B66C"/></svg></div>
+    </div>
+  </section>
+
+  <section class="band story">
+    <div class="wrap">
+      <h2 class="reveal">Built by Collectors. Inspired by the Community.</h2>
+      <div class="reveal">
+        <p>We believe there’s something special about collecting.</p>
+        <p>It’s the excitement of opening a pack, the anticipation of what might be inside, and that unforgettable feeling when you pull a card you’ve been searching for.</p>
+        <p>For some, it’s a hobby that brings back childhood memories. For others, it’s the beginning of a brand-new passion. No matter where you are in your collecting journey, there’s something that brings us all together: the excitement of the next pack.</p>
+        <p>Fresh Pack Vending was created to bring that experience to more people.</p>
+        <p>We’re combining our passion for trading cards with modern vending technology to make collecting easier to access, wherever life takes you.</p>
+        <p class="strong">Because sometimes, all it takes is one pack to create a memory.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band mission">
+    <div class="wrap reveal">
+      <h2>Making Collecting More Accessible.</h2>
+      <p>Our mission is simple: bring the excitement of trading cards to more people.</p>
+      <p>We want to make it easier for collectors, fans, families, and newcomers to discover and enjoy the hobby. By placing trading card vending machines in convenient locations, we’re creating more opportunities for people to experience the fun of collecting.</p>
+      <p>Whether you’re adding to a collection, searching for your next big pull, or buying your very first pack, we’re here to make that experience a little easier and a lot more exciting.</p>
+      <p class="strong">More access. More excitement. More reasons to collect.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2 class="reveal">A Fresh Way to Collect.</h2>
+      <p class="lead reveal">We’ve reimagined how people discover and purchase trading cards. Our modern vending machines bring the collecting experience directly to the places you already visit.</p>
+      <div class="grid">
+        <div class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#202329" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><h3>Convenience Without the Extra Trip</h3><p>Find trading cards in convenient locations and pick up your next pack while you’re out and about.</p></div>
+        <div class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#202329" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L12 17.3l-5.6 3 1.2-6.3L3 9.6l6.3-.8L12 3Z"/></svg></span><h3>The Excitement of the Unknown</h3><p>Every pack brings the possibility of something special. Experience the anticipation, the surprise, and the thrill of discovering what’s inside.</p></div>
+        <div class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#202329" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></svg></span><h3>Something for Every Collector</h3><p>Whether you’re a longtime collector or just getting started, we want to make the hobby welcoming and accessible to everyone.</p></div>
+        <div class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#202329" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 7h8M8 11h8M9 17h6"/></svg></span><h3>A Modern Vending Experience</h3><p>Our machines combine modern technology with a simple, convenient purchasing experience, making it easier than ever to grab a fresh pack.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band more">
+    <div class="wrap reveal">
+      <h2>It’s About More Than What’s Inside the Pack.</h2>
+      <p>Trading cards are about more than cardboard.</p>
+      <p>They’re about the memories, the friendships, the nostalgia, and the excitement of finding something special.</p>
+      <p>They’re about sharing your favorite cards with friends, completing a collection you’ve been working on for years, and introducing someone new to a hobby you love.</p>
+      <p>For some, it’s reliving childhood memories. For others, it’s creating brand-new ones.</p>
+      <p>At Fresh Pack Vending, we want to be part of those moments.</p>
+      <p>We’re not just bringing trading cards to more locations. We’re helping bring the collecting experience to more people.</p>
+      <p class="strong">And we think that’s pretty special.</p>
+    </div>
+  </section>
+
+  <section class="band partner">
+    <div class="wrap">
+      <div class="box reveal">
+        <h2>Bring Fresh Pack Vending to Your Location.</h2>
+        <p>Have a business, retail space, or high-traffic location that could be a great fit for a trading card vending machine?</p>
+        <p>We partner with businesses and property owners to bring a unique, convenient collectibles experience to their customers and visitors.</p>
+        <p>Our vending machines offer an opportunity to introduce something fun and engaging to your location while giving collectors another place to find their favorite trading cards.</p>
+        <p>We’re always looking to connect with great locations and build partnerships that make sense for everyone.</p>
+        <p class="strong">Let’s bring something exciting to your customers.</p>
+        <div class="row"><a class="btn alt" href="index.html#request">Become a location partner</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band closing">
+    <div class="wrap reveal">
+      <h2>Your Next Favorite Pull Is Just Around the Corner.</h2>
+      <p>Whether you’re a lifelong collector or opening your very first pack, there’s always something exciting waiting to be discovered.</p>
+      <p>We’re making it easier to find your next pack, enjoy the hobby, and be part of the collecting community.</p>
+      <p class="strong">Find your next pack. Make your next memory.</p>
+      <p>Welcome to Fresh Pack Vending.</p>
+      <div class="row">
+        <a class="btn alt" href="index.html#request">Become a location partner</a>
+        <a class="btn line" href="mailto:freshpackvending@gmail.com">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer><div class="wrap"><a href="index.html">Home</a><a href="about-us.html">About us</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><br>© Fresh Pack Vending</div></footer>
+<script>
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+  document.documentElement.classList.add("js");
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  }), { threshold: .12 });
+  document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+}
+</script>
+</body>
+</html>
